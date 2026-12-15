@@ -52,10 +52,12 @@ The importance of behavioral interviews is increasing as AI generates more code.
 ## How to prepare for behavioral interviews
 
 1. Learn the STAR answer format
-1. Prepare your answers to commonly asked questions
+1. Organize your key stories
+1. Prepare answers to the Big Three Questions
+1. Practice other questions by yourself or with AI
 1. Prepare experiences to showcase fit to the company's culture / core values
 1. Try out mock behavioral interviews
-1. Use structured courses
+1. Expand your knowledge with newsletters, books, and courses
 
 ### 1. Learn the STAR answer format
 
